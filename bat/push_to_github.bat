@@ -2,7 +2,7 @@
 title Push FurniFlow to GitHub
 echo ===============================================================
 echo          Pushing FurniFlow project to GitHub Repository
-echo       Repository: https://github.com/emontal90/Furni-Flow90.git
+echo       Repository: https://github.com/emontal303-rgb/Furni-Flow90.git
 echo ===============================================================
 echo.
 cd /d "%~dp0.."

@@ -75,12 +75,12 @@ echo [SUCCESS] Release v%NEW_VER% pushed cleanly!
 echo GitHub Actions is now building the APK in the cloud.
 echo.
 echo 1. GitHub Actions Status:
-echo    https://github.com/emontal90/Furni-Flow90/actions
+echo    https://github.com/emontal303-rgb/Furni-Flow90/actions
 echo.
 echo 2. GitHub Releases link:
-echo    https://github.com/emontal90/Furni-Flow90/releases/latest
+echo    https://github.com/emontal303-rgb/Furni-Flow90/releases/latest
 echo    Direct Download Link:
-echo    https://github.com/emontal90/Furni-Flow90/releases/latest/download/FurniFlow-App.apk
+echo    https://github.com/emontal303-rgb/Furni-Flow90/releases/latest/download/FurniFlow-App.apk
 echo ====================================================================
 echo.
 goto :DONE
