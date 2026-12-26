@@ -36,11 +36,11 @@ class AppUpdateService {
       ValueNotifier<AppUpdateInfo?>(null);
 
   static const String _latestReleaseApi =
-      'https://api.github.com/repos/emontal90/Furni-Flow90/releases/latest';
+      'https://api.github.com/repos/emontal303-rgb/Furni-Flow90/releases/latest';
   static const String _allowedDownloadPrefix =
-      'https://github.com/emontal90/Furni-Flow90/releases/download/';
+      'https://github.com/emontal303-rgb/Furni-Flow90/releases/download/';
   static const String _allowedReleasePagePrefix =
-      'https://github.com/emontal90/Furni-Flow90/releases/';
+      'https://github.com/emontal303-rgb/Furni-Flow90/releases/';
 
   static const Set<String> _trustedDownloadHosts = {
     'github.com',
